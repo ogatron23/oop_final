@@ -12,6 +12,16 @@ Controls: WASD or arrow keys to move.
 - Increases it = `HealthPack` (HealthPack.cs)
 - Data class = `ConvoyData(speed, routeLength)` (ConvoyData.cs), created in `Convoy.Start()`
 
+## Inheritance (Step 2)
+
+- Base class = `Pickup : MonoBehaviour` (Pickup.cs)
+  - shared touch code (`OnTriggerEnter`, `GetComponent`, `Destroy`) is written once, here
+  - `protected int amount` for the children
+  - `protected virtual void Apply(Player player)`
+- Child classes:
+  - `Mine : Pickup` overrides `Apply` and lowers health by `amount`, then calls `base.Apply()`
+  - `HealthPack : Pickup` overrides `Apply` and raises health by `amount`, then calls `base.Apply()`
+
 ## Extra mechanic
 
 `Convoy` + `ConvoyZone`: the convoy moves forward only while the player is inside its zone. The zone is red when the player is outside and green when the player is inside. `Convoy.Progress` is guarded between 0 and the route length.
