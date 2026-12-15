@@ -324,7 +324,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7fe261d7229be34fa981be58ec54844, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Mine
-  damage: 25
+  amount: 25
 --- !u!23 &278008936
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -594,7 +594,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5fefce11c7fee1d4883b030c4e564514, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthPack
-  healAmount: 20
+  amount: 20
 --- !u!23 &622027919
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -810,7 +810,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5fefce11c7fee1d4883b030c4e564514, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthPack
-  healAmount: 20
+  amount: 20
 --- !u!23 &729386321
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1026,7 +1026,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5fefce11c7fee1d4883b030c4e564514, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthPack
-  healAmount: 20
+  amount: 20
 --- !u!23 &1047090556
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1402,7 +1402,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7fe261d7229be34fa981be58ec54844, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Mine
-  damage: 25
+  amount: 25
 --- !u!23 &1512927195
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1618,7 +1618,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7fe261d7229be34fa981be58ec54844, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Mine
-  damage: 25
+  amount: 25
 --- !u!23 &1688487704
 MeshRenderer:
   m_ObjectHideFlags: 0

@@ -1,17 +1,8 @@
-using UnityEngine;
-
-public class Mine : MonoBehaviour
+public class Mine : Pickup
 {
-    [SerializeField] private int damage = 25;
-
-    private void OnTriggerEnter(Collider other)
+    protected override void Apply(Player player)
     {
-        Player player = other.GetComponent<Player>();
-        if (player != null)
-        {
-            player.Health = player.Health - damage;
-            Debug.Log("Mine! Health: " + player.Health);
-            Destroy(gameObject);
-        }
+        player.Health = player.Health - amount;
+        base.Apply(player);
     }
 }
