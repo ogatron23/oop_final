@@ -276,6 +276,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   moveSpeed: 6
+  maxHealth: 100
 --- !u!1 &563567698
 GameObject:
   m_ObjectHideFlags: 0
@@ -375,6 +376,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 608588974}
+  - component: {fileID: 608588975}
   m_Layer: 0
   m_Name: Convoy
   m_TagString: Untagged
@@ -404,6 +406,21 @@ Transform:
   - {fileID: 1155337115}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &608588975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 608588973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46693346f5400424c9e3f7e479f0740a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Convoy
+  speed: 3
+  routeLength: 185
+  zone: {fileID: 1155337116}
 --- !u!1 &696613862
 GameObject:
   m_ObjectHideFlags: 0
@@ -683,6 +700,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1155337115}
+  - component: {fileID: 1155337117}
+  - component: {fileID: 1155337116}
   m_Layer: 0
   m_Name: ConvoyZone
   m_TagString: Untagged
@@ -706,6 +725,42 @@ Transform:
   - {fileID: 1542866228}
   m_Father: {fileID: 608588974}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1155337116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1155337114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5623543459d677b4c841a4ed573db039, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ConvoyZone
+  disk: {fileID: 1542866229}
+  activeColor: {r: 0.2, g: 1, b: 0.4, a: 0.35}
+  idleColor: {r: 1, g: 0.25, b: 0.2, a: 0.35}
+--- !u!135 &1155337117
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1155337114}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 5
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1386798224
 GameObject:
   m_ObjectHideFlags: 0
